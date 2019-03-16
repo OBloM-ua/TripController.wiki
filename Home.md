@@ -1,5 +1,5 @@
 Welcome to the TripController wiki!
-brew command 
 
-mysql -uroot 
-brew services start mysql
+
+docker run -p 3306:3306 -d --name mysql -e MYSQL_ROOT_PASSWORD=password mysql/mysql-server
+docker ps
