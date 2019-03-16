@@ -1,5 +1,5 @@
 Welcome to the TripController wiki!
 
 
-docker run -p 3306:3306 -d --name mysql -e MYSQL_ROOT_PASSWORD=password mysql/mysql-server
+docker run --name=mysql -d -p 3306:3306 -e MYSQL_USER=oleh -e MYSQL_PASSWORD=7123042 -e MYSQL_DATABASE=TC 
 docker ps
